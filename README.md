@@ -5,7 +5,7 @@ I build open-source, privacy-first web utilities focused on **Indian public admi
 ---
 
 #### Featured Project
-- **[Real](https://github.com/mohangahalot/Real)** — An open-source, privacy-first toolkit for Indian public administration, financial calculations, government employee utilities, and transparent procurement.
+- **[Real](https://github.com/mohangahalot/Real)** — An open-source, privacy-first toolkit for Indian public administration, financial calculations, government employee utilities, and transparent procurement. [Live demo](https://mohangahalot.github.io/Real/)
 
 #### Focus Areas
 - **Privacy-first design:** Client-side tools that run locally in the browser with no unnecessary tracking or data collection.
@@ -13,7 +13,7 @@ I build open-source, privacy-first web utilities focused on **Indian public admi
 - **Accessible web tools:** Lightweight, fast-loading JavaScript utilities built for everyday usability.
 
 #### Core Stack
-`JavaScript` · `HTML5` · `CSS3` · `Firebase`
+`JavaScript` · `HTML5` · `CSS3`
 
 ---
 
