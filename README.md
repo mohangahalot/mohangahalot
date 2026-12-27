@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi, I'm Mohan Gahalot
 
-<!--
-**mohangahalot/mohangahalot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build open-source, privacy-first web utilities focused on **Indian public administration**, **financial calculations**, and **transparent procurement workflows**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Featured Project
+- **[Real](https://github.com/mohangahalot/Real)** — An open-source, privacy-first toolkit for Indian public administration, financial calculations, government employee utilities, and transparent procurement.
+
+#### Focus Areas
+- **Privacy-first design:** Client-side tools that run locally in the browser with no unnecessary tracking or data collection.
+- **Practical governance utilities:** Simplifying repetitive calculations, procurement checks, and administrative workflows.
+- **Accessible web tools:** Lightweight, fast-loading JavaScript utilities built for everyday usability.
+
+#### Core Stack
+`JavaScript` · `HTML5` · `CSS3` · `Firebase`
+
+---
+
+*Open to suggestions, bug reports, and collaborations on civic-tech and public-utility projects—feel free to open an issue on any repository.*
